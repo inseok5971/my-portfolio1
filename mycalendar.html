@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My-Calendar — 일정과 로컬 폴더를 잇는 AI 데스크톱 스케줄러</title>
+<meta name="description" content="일정과 로컬 작업 폴더를 연결한 AI 데스크톱 스케줄러. 자연어 일정 입력, 폴더 안건 3초 브리핑, macOS/Windows 완제품 배포.">
+<meta property="og:title" content="My-Calendar — 일정과 로컬 폴더를 잇는 AI 데스크톱 스케줄러">
+<meta property="og:description" content="회의 직전 탐색기를 뒤적이는 시간을 없애는 macOS/Windows 네이티브 생산성 도구">
+<meta property="og:type" content="article">
+<meta property="og:image" content="assets/mycalendar-screenshot.jpg">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="wrap">
+
+  <a href="index.html" class="back-link">← 전체 프로젝트</a>
+
+  <div class="case-hero"><img src="assets/mycalendar-screenshot.jpg" alt="My-Calendar 메인 화면 — 일정과 로컬 폴더가 연동된 데스크톱 캘린더"></div>
+
+  <div class="case-header">
+    <h1>My-Calendar — 일정과 로컬 폴더를 잇는 AI 데스크톱 스케줄러</h1>
+    <p class="tagline">회의 직전 탐색기를 뒤적이는 시간을 없애는, macOS/Windows 네이티브 생산성 도구</p>
+  </div>
+
+  <div class="case-section">
+    <h2>Problem</h2>
+    <p>모니터 옆 포스트잇에 할 일을 적어두고 일하다, 작업에 몰입한 나머지 회의 시간을 놓칠 뻔한 적이 여러 번 있었습니다. 종이 메모는 알림을 주지 않으니까요. 그리고 막상 회의 시간이 닥치면, 관련 프로젝트 폴더나 기획서·코드를 찾느라 탐색기(Finder)를 한참 뒤적이게 되는 것도 매번 반복되는 스트레스였습니다.</p>
+    <p class="quote-line">"손으로 적던 그 직관적인 느낌은 살리되, 제때 알림을 주고, 스케줄을 누르면 관련 폴더까지 한 번에 열어줄 순 없을까?"</p>
+  </div>
+
+  <div class="case-section">
+    <h2>핵심 기능</h2>
+    <ul>
+      <li><strong>자연어 스마트 퀵-애드</strong> — "오늘 저녁 7시 세종 공모전 최종 점검, 폴더는 /Portfolio"처럼 한 줄만 입력하면, 오프라인 규칙 파서가 시간과 작업 폴더를 파싱해 달력에 바로 배치</li>
+      <li><strong>폴더 안건 3초 브리핑</strong> — 일정에 연결된 로컬 폴더 내 문서들을 백그라운드에서 스캔해, 오늘 다뤄야 할 핵심 쟁점 3줄을 팝업으로 요약 (Gemini LLM 연동)</li>
+      <li><strong>원클릭 Finder/탐색기 다이렉트 오픈</strong> — 일정 카드의 폴더 태그를 클릭하면 작업 폴더가 바로 열려, 업무 전환 비용을 없앰</li>
+      <li><strong>정시 시스템 알림 + 플로팅 미니보드</strong> — 다른 창에 가려지지 않는 반투명 '항상 위' 미니보드를 모니터 구석에 띄워둘 수 있음</li>
+      <li><strong>macOS &amp; Windows 듀얼 OS 완제품 배포</strong> — 브라우저 접속 없이 바로 실행되는 100% 로컬 독립 실행 바이너리</li>
+    </ul>
+    <img class="shot" src="assets/mycalendar-demo.gif" alt="My-Calendar 실사용 데모 — 자연어 일정 입력부터 폴더 원클릭 오픈까지 8초 시연">
+    <p class="shot-caption">8초 실사용 데모 — 자연어 입력 → 폴더 안건 브리핑 → 원클릭 폴더 오픈</p>
+  </div>
+
+  <div class="case-section">
+    <h2>솔직한 개발 과정 — v1.0의 한계가 v2.0을 만들었다</h2>
+    <p>v1.0에서는 "일정 카드를 누르면 연결된 로컬 폴더가 1초 만에 열리는" 기능까지 구현해 실제로 편하게 쓰고 있었습니다. 하지만 매일 쓰다 보니 두 가지 한계가 뚜렷하게 보였습니다 — 일정을 등록할 때마다 날짜·시간·폴더를 일일이 지정해야 하는 번거로움, 그리고 폴더를 1초 만에 열더라도 회의 전 수많은 문서 중 '오늘 진짜 다뤄야 할 안건'을 파악하려면 결국 문서를 하나하나 읽어야 한다는 점이었습니다.</p>
+    <p>이 한계를 풀기 위해 2026 세종사이버대학교 AI 공모전 출품을 계기로, 로컬 오프라인 NLP 파서와 Gemini LLM을 결합한 하이브리드 AI 엔진을 직접 설계해 'My-Calendar v2.0 (AI Smart Workspace Edition)'으로 메이저 릴리즈했습니다. 자연어 입력과 문서 요약이라는 두 기능을 각각 다른 엔진(오프라인 규칙 기반 파서 / 온라인 LLM)으로 나눠 설계한 것이 이번 버전의 핵심 판단이었습니다.</p>
+  </div>
+
+  <div class="case-section">
+    <h2>기술 스택 &amp; 직접 구현 범위</h2>
+    <table class="stack-table">
+      <tr><td>macOS 앱 (Swift + AppKit)</td><td>Apple Silicon / Intel Universal Binary로 직접 빌드·배포</td></tr>
+      <tr><td>Windows 앱 (Electron + Native Node File System)</td><td>Win 10/11 대응 완제품 배포</td></tr>
+      <tr><td>자연어 일정 파싱</td><td>오프라인 규칙 기반 NLP 파서 직접 설계</td></tr>
+      <tr><td>폴더 안건 요약</td><td>Gemini LLM API 연동 구현</td></tr>
+      <tr><td>공모전 검증</td><td>2026 세종사이버대학교 AI 공모전 출품작</td></tr>
+    </table>
+  </div>
+
+  <div class="case-section">
+    <h2>배운 점</h2>
+    <ul>
+      <li>종이 메모의 직관성은 살리면서, 디지털 알림과 자동화를 더하는 방향이 실제 업무 생산성을 바꿨습니다.</li>
+      <li>v1.0을 실사용하며 발견한 두 가지 불편(등록 번거로움, 안건 파악 어려움)이 다음 버전의 설계 방향을 그대로 결정했습니다 — 기능은 책상 앞에서 떠올리는 게 아니라 실사용에서 나온다는 걸 다시 배웠습니다.</li>
+      <li>자연어 파싱과 문서 요약을 하나의 거대한 AI 호출로 묶지 않고, 오프라인 파서(빠른 처리)와 온라인 LLM(깊은 이해)으로 역할을 나눈 것이 속도와 비용 모두에서 더 나은 선택이었습니다.</li>
+    </ul>
+  </div>
+
+  <div class="case-links">
+    <a href="https://github.com/inseok5971/My-Calendar" target="_blank">GitHub &amp; 다운로드</a>
+  </div>
+
+</div>
+
+</body>
+</html>
