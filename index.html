@@ -14,122 +14,227 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css">
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="home.css">
 </head>
-<body>
+<body class="home">
 
-<div class="wrap">
-
-  <header class="hub-header">
-    <h1 class="name">정인석</h1>
-    <p class="positioning">7년간 현장에서 카메라를 들었고, 지금은 코드로 현장을 만듭니다.</p>
-    <div class="badges">
-      <span class="badge">JavaScript</span>
-      <span class="badge">Supabase</span>
-      <span class="badge">Swift</span>
-      <span class="badge">Electron</span>
-      <span class="badge">Python</span>
+<nav class="h-nav">
+  <div class="h-wrap">
+    <div class="h-mark">정인석<span>.</span></div>
+    <div class="h-nav-links">
+      <a href="#work">프로젝트</a>
+      <a href="#learning">자격증</a>
+      <a href="#contact">연락처</a>
     </div>
-    <div class="links">
-      <a href="https://github.com/inseok5971" target="_blank">GitHub</a>
-      <a href="https://www.linkedin.com/in/%EC%9D%B8%EC%84%9D-%EC%A0%95-81ab9b448/" target="_blank">LinkedIn</a>
-      <a href="assets/정인석_이력서_공개용.pdf" target="_blank">이력서</a>
+  </div>
+</nav>
+
+<header class="h-hero">
+  <div class="h-wrap">
+    <p class="h-hero-kicker">정인석 · 웹 개발자</p>
+    <h1>7년간 카메라 뒤에 있었고,<br>지금은 코드를 씁니다<span class="h-cursor" aria-hidden="true"></span></h1>
+    <p class="h-lede">영상 현장에서 7년간 장비와 사람, 일정을 다뤘습니다. 지금은 그 경험으로 문제를 발견하고, 직접 코드로 풀어냅니다. FRAME과 My-Calendar, 두 프로덕트를 기획부터 배포까지 혼자 만들었습니다.</p>
+    <div class="h-hero-actions">
+      <a href="#work" class="h-btn h-btn-primary">만든 것 보기</a>
+      <a href="assets/정인석_이력서_공개용.pdf" target="_blank" class="h-btn h-btn-ghost">이력서</a>
     </div>
-  </header>
+    <div class="h-hero-stats">
+      <div class="h-stat">
+        <div class="h-stat-num">7년</div>
+        <div class="h-stat-label">영상 제작 현장 경력</div>
+      </div>
+      <div class="h-stat">
+        <div class="h-stat-num">2개</div>
+        <div class="h-stat-label">기획부터 배포까지 직접 만든 프로덕트</div>
+      </div>
+      <div class="h-stat">
+        <div class="h-stat-num">Mac / Win</div>
+        <div class="h-stat-label">듀얼 OS 네이티브 앱 배포 경험</div>
+      </div>
+    </div>
+  </div>
+</header>
 
-  <section>
-    <p class="section-label">Projects</p>
-    <div class="project-grid">
+<section class="h-timeline h-reveal">
+  <div class="h-wrap">
+    <div class="h-timeline-head">
+      <h2>카메라에서 코드로</h2>
+      <p>현장에서 느낀 불편을 그냥 넘기지 않고, 직접 풀어보기로 한 지난 1년의 흐름입니다.</p>
+    </div>
+    <div class="h-timeline-track">
+      <div class="h-tl-item">
+        <div class="h-tl-year">2019 – 2025</div>
+        <h3>영상 제작 현장 7년</h3>
+        <p>카메라 바디와 렌즈를 수없이 사고팔며, 장비 거래의 불신과 비효율을 몸으로 겪었습니다.</p>
+      </div>
+      <div class="h-tl-item">
+        <div class="h-tl-year">2026</div>
+        <h3>AI·개발 학습 시작</h3>
+        <p>Anthropic, OpenAI, Google Cloud, IBM 등에서 AI·개발 기초를 다지며 코드로 문제를 푸는 법을 배웠습니다.</p>
+      </div>
+      <div class="h-tl-item">
+        <div class="h-tl-year">2026</div>
+        <h3>FRAME 출시</h3>
+        <p>카메라·필름 전문 중고거래 플랫폼을 기획부터 Supabase 연동까지 직접 만들어 배포했습니다.</p>
+      </div>
+      <div class="h-tl-item">
+        <div class="h-tl-year">2026</div>
+        <h3>My-Calendar v2.0</h3>
+        <p>세종사이버대학교 AI 공모전 출품작으로, macOS·Windows 듀얼 OS 데스크톱 앱을 완성했습니다.</p>
+      </div>
+    </div>
+  </div>
+</section>
 
-      <a href="frame.html" class="project-card is-link">
-        <div class="thumb">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
-            <rect x="2.5" y="7" width="19" height="13" rx="2"/>
-            <path d="M8 7l1.6-2.5h4.8L16 7"/>
-            <circle cx="12" cy="13.5" r="3.6"/>
-          </svg>
+<section id="work" class="h-project h-reveal">
+  <div class="h-wrap">
+    <div class="h-project-grid">
+      <div class="h-project-media">
+        <div class="h-frame">
+          <div class="h-frame-bar"><span></span><span></span><span></span></div>
+          <img src="assets/frame-detail.jpg" alt="FRAME 매물 상세 화면 — 셔터수 검증 리포트와 실거래 시세 분석">
         </div>
-        <h3>FRAME</h3>
-        <p>카메라·필름 전문 중고거래 플랫폼</p>
-        <div class="tags">
-          <span class="tag">Supabase</span>
-          <span class="tag">JavaScript</span>
+      </div>
+      <div class="h-project-copy">
+        <p class="h-eyebrow">FRAME</p>
+        <h2>카메라 하나만 전문으로 다루는 중고거래</h2>
+        <p class="h-tagline">"상태 S급"이라는 말만 믿고 나갔다가 스크래치 난 렌즈를 받아본 경험에서 시작했습니다. 수백만 원대 장비를 눈탱이 맞을 걱정 없이 거래할 수 있는, 카메라·필름 전용 버티컬 마켓플레이스입니다.</p>
+        <div class="h-chip-row">
+          <span class="h-chip">PASS 2단계 본인인증</span>
+          <span class="h-chip">셔터수 메타데이터 검증</span>
+          <span class="h-chip">6개월 실거래 시세 분석</span>
+          <span class="h-chip">Supabase · JavaScript</span>
+        </div>
+        <div class="h-project-actions">
+          <a href="frame.html" class="h-link-accent">자세히 보기</a>
+          <a href="https://inseok5971.github.io/frame/" target="_blank">라이브 데모</a>
+          <a href="https://github.com/inseok5971/frame" target="_blank">GitHub</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="h-project is-reverse h-reveal">
+  <div class="h-wrap">
+    <div class="h-project-grid">
+      <div class="h-project-media">
+        <div class="h-frame h-frame-plain">
+          <img src="assets/mycalendar-demo.gif" alt="My-Calendar 실사용 데모 — 자연어 일정 입력부터 폴더 원클릭 오픈까지">
+        </div>
+      </div>
+      <div class="h-project-copy">
+        <p class="h-eyebrow">My-Calendar</p>
+        <h2>일정과 로컬 폴더를 잇는 AI 스케줄러</h2>
+        <p class="h-tagline">회의 직전마다 탐색기를 뒤적이던 시간을 없앴습니다. 한 줄만 입력하면 일정과 작업 폴더가 바로 연결되고, 폴더 속 문서는 3줄로 요약돼 회의 전에 바로 보입니다.</p>
+        <div class="h-chip-row">
+          <span class="h-chip">자연어 일정 입력</span>
+          <span class="h-chip">폴더 안건 3초 브리핑</span>
+          <span class="h-chip">macOS · Windows 완제품</span>
+          <span class="h-chip">Swift · Electron · Gemini</span>
+        </div>
+        <div class="h-project-actions">
+          <a href="mycalendar.html" class="h-link-accent">자세히 보기</a>
+          <a href="https://github.com/inseok5971/My-Calendar" target="_blank">GitHub &amp; 다운로드</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="learning" class="h-learning h-reveal">
+  <div class="h-wrap">
+    <h2>계속 배우고 있습니다</h2>
+    <p>개발을 독학으로 시작한 지 1년이 채 안 됐다는 걸 숨기지 않습니다. 기초를 쌓으려 들은 과정들입니다.</p>
+    <div class="h-cert-strip">
+
+      <a href="assets/certifications/claude-ai-fluency.pdf" target="_blank" class="h-cert-item">
+        <img src="assets/certifications/claude-ai-fluency.webp" alt="">
+        <div>
+          <div class="h-cert-name">AI Fluency: Framework and Foundations</div>
+          <div class="h-cert-org">Anthropic · Claude Academy</div>
         </div>
       </a>
 
-      <a href="mycalendar.html" class="project-card is-link">
-        <div class="thumb">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
-            <rect x="3" y="5" width="18" height="16" rx="2"/>
-            <path d="M3 9.5h18M8 3v4M16 3v4"/>
-          </svg>
+      <a href="assets/certifications/openai-ai-foundations.png" target="_blank" class="h-cert-item">
+        <img src="assets/certifications/openai-ai-foundations.png" alt="">
+        <div>
+          <div class="h-cert-name">AI Foundations</div>
+          <div class="h-cert-org">OpenAI Academy</div>
         </div>
-        <h3>My-Calendar</h3>
-        <p>일정과 로컬 작업 폴더를 잇는 AI 데스크톱 스케줄러 (Mac / Windows)</p>
-        <div class="tags">
-          <span class="tag">Swift</span>
-          <span class="tag">Electron</span>
+      </a>
+
+      <a href="assets/certifications/google-intro-genai.png" target="_blank" class="h-cert-item">
+        <img src="assets/certifications/google-intro-genai.png" alt="">
+        <div>
+          <div class="h-cert-name">Introduction to Generative AI</div>
+          <div class="h-cert-org">Google Cloud</div>
+        </div>
+      </a>
+
+      <a href="assets/certifications/google-intro-llm.png" target="_blank" class="h-cert-item">
+        <img src="assets/certifications/google-intro-llm.png" alt="">
+        <div>
+          <div class="h-cert-name">Introduction to Large Language Models</div>
+          <div class="h-cert-org">Google Cloud</div>
+        </div>
+      </a>
+
+      <a href="assets/certifications/google-ai-principles.png" target="_blank" class="h-cert-item">
+        <img src="assets/certifications/google-ai-principles.png" alt="">
+        <div>
+          <div class="h-cert-name">Applying AI Principles with Google Cloud</div>
+          <div class="h-cert-org">Google Cloud</div>
+        </div>
+      </a>
+
+      <a href="assets/certifications/ibm-ai-fundamentals.png" target="_blank" class="h-cert-item">
+        <img src="assets/certifications/ibm-ai-fundamentals.png" alt="">
+        <div>
+          <div class="h-cert-name">Artificial Intelligence Fundamentals</div>
+          <div class="h-cert-org">IBM SkillsBuild</div>
         </div>
       </a>
 
     </div>
-  </section>
+  </div>
+</section>
 
-  <section>
-    <p class="section-label">Certifications</p>
-    <div class="cert-grid">
-
-      <a href="assets/certifications/claude-ai-fluency.pdf" target="_blank" class="cert-card">
-        <img src="assets/certifications/claude-ai-fluency.webp" alt="Anthropic Claude Academy — AI Fluency: Framework and Foundations">
-        <div class="cert-info">
-          <h4>AI Fluency: Framework and Foundations</h4>
-          <p>Anthropic · Claude Academy</p>
-        </div>
-      </a>
-
-      <a href="assets/certifications/openai-ai-foundations.png" target="_blank" class="cert-card">
-        <img src="assets/certifications/openai-ai-foundations.png" alt="OpenAI Academy — AI Foundations">
-        <div class="cert-info">
-          <h4>AI Foundations</h4>
-          <p>OpenAI Academy</p>
-        </div>
-      </a>
-
-      <a href="assets/certifications/google-intro-genai.png" target="_blank" class="cert-card">
-        <img src="assets/certifications/google-intro-genai.png" alt="Google Cloud — Introduction to Generative AI">
-        <div class="cert-info">
-          <h4>Introduction to Generative AI</h4>
-          <p>Google Cloud</p>
-        </div>
-      </a>
-
-      <a href="assets/certifications/google-intro-llm.png" target="_blank" class="cert-card">
-        <img src="assets/certifications/google-intro-llm.png" alt="Google Cloud — Introduction to Large Language Models">
-        <div class="cert-info">
-          <h4>Introduction to Large Language Models</h4>
-          <p>Google Cloud</p>
-        </div>
-      </a>
-
-      <a href="assets/certifications/google-ai-principles.png" target="_blank" class="cert-card">
-        <img src="assets/certifications/google-ai-principles.png" alt="Google Cloud — Applying AI Principles with Google Cloud">
-        <div class="cert-info">
-          <h4>Applying AI Principles with Google Cloud</h4>
-          <p>Google Cloud</p>
-        </div>
-      </a>
-
-      <a href="assets/certifications/ibm-ai-fundamentals.png" target="_blank" class="cert-card">
-        <img src="assets/certifications/ibm-ai-fundamentals.png" alt="IBM SkillsBuild — Artificial Intelligence Fundamentals">
-        <div class="cert-info">
-          <h4>Artificial Intelligence Fundamentals</h4>
-          <p>IBM SkillsBuild</p>
-        </div>
-      </a>
-
+<footer id="contact" class="h-footer h-reveal">
+  <div class="h-wrap">
+    <h2>같이 일해볼까요?</h2>
+    <div class="h-footer-row">
+      <p class="h-lede" style="margin:0;">채용 제안이든, 프로젝트에 대한 질문이든 편하게 연락 주세요.</p>
+      <div class="h-footer-links">
+        <a href="mailto:jis5971@naver.com">이메일</a>
+        <a href="https://github.com/inseok5971" target="_blank">GitHub</a>
+        <a href="https://www.linkedin.com/in/%EC%9D%B8%EC%84%9D-%EC%A0%95-81ab9b448/" target="_blank">LinkedIn</a>
+        <a href="assets/정인석_이력서_공개용.pdf" target="_blank">이력서</a>
+      </div>
     </div>
-  </section>
+    <div class="h-footer-bottom">
+      <span>정인석 — 영상 제작자에서 개발자로</span>
+      <span>JavaScript · Supabase · Swift · Electron · Python</span>
+    </div>
+  </div>
+</footer>
 
-</div>
+<script>
+  var sections = document.querySelectorAll('.h-reveal');
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-visible');
+          io.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.15 });
+    sections.forEach(function (s) { io.observe(s); });
+  } else {
+    sections.forEach(function (s) { s.classList.add('is-visible'); });
+  }
+</script>
 
 </body>
 </html>
