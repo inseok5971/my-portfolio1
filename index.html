@@ -14,13 +14,27 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css">
 <link rel="stylesheet" href="style.css">
-<link rel="stylesheet" href="home.css">
+<link rel="stylesheet" href="home.css?v=20261217">
+<noscript>
+<style>
+  /* JS가 꺼져 있으면 .is-visible 클래스가 절대 붙지 않아 .h-reveal/.h-stagger-item이
+     opacity:0로 영구히 숨어버린다. 스크롤 애니메이션은 포기하더라도 콘텐츠 자체는
+     보이도록 강제로 최종 상태를 고정한다. */
+  .h-reveal, .h-stagger-item {
+    opacity: 1 !important;
+    transform: none !important;
+    clip-path: none !important;
+  }
+</style>
+</noscript>
 </head>
 <body class="home">
+<div class="h-scroll-progress" aria-hidden="true"></div>
+<div class="h-page-glow" aria-hidden="true"></div>
 
 <nav class="h-nav">
   <div class="h-wrap">
-    <div class="h-mark">정인석<span>.</span></div>
+    <div class="h-mark">정인석</div>
     <div class="h-nav-links">
       <a href="#work">프로젝트</a>
       <a href="#learning">자격증</a>
@@ -33,7 +47,7 @@
   <div class="h-wrap">
     <p class="h-hero-kicker">정인석 · 웹 개발자</p>
     <h1>7년간 카메라 뒤에 있었고,<br>지금은 코드를 씁니다<span class="h-cursor" aria-hidden="true"></span></h1>
-    <p class="h-lede">영상 현장에서 7년간 장비와 사람, 일정을 다뤘습니다. 지금은 그 경험으로 문제를 발견하고, 직접 코드로 풀어냅니다. FRAME과 My-Calendar, 두 프로덕트를 기획부터 배포까지 혼자 만들었습니다.</p>
+    <p class="h-lede">드라마 현장과 엔터테인먼트 현장을 오가며 7년을 보냈고, 이후 제품 제작·창업 교육 분야 회사들과 일하며 창업 멘토로 회사마다 다른 비즈니스 모델·수익구조·마케팅을 들여다봤습니다. 매번 다른 사람과 일정이 맞물리는 현장에서 회사마다 진짜 필요한 게 무엇인지 파악하는 감각을 길렀고, 지금은 그 감각으로 문제를 발견해 직접 코드로 풀어냅니다. FRAME과 My-Calendar, 두 프로덕트를 기획부터 배포까지 혼자 만들었습니다.</p>
     <div class="h-hero-actions">
       <a href="#work" class="h-btn h-btn-primary">만든 것 보기</a>
       <a href="assets/정인석_이력서_공개용.pdf" target="_blank" class="h-btn h-btn-ghost">이력서</a>
@@ -62,25 +76,68 @@
       <p>현장에서 느낀 불편을 그냥 넘기지 않고, 직접 풀어보기로 한 지난 1년의 흐름입니다.</p>
     </div>
     <div class="h-timeline-track">
-      <div class="h-tl-item">
-        <div class="h-tl-year">2019 – 2025</div>
-        <h3>영상 제작 현장 7년</h3>
-        <p>카메라 바디와 렌즈를 수없이 사고팔며, 장비 거래의 불신과 비효율을 몸으로 겪었습니다.</p>
+      <div class="h-tl-item h-tl-item--featured h-stagger-item">
+        <div class="h-tl-photo-col">
+          <div class="h-tl-media">
+            <div class="h-frame h-tl-photo">
+              <img src="assets/career-product-1.jpg" alt="스튜디오에서 돌 위에 놓인 향수 제품들을 어두운 톤으로 촬영한 사진" loading="lazy">
+            </div>
+            <div class="h-frame h-tl-photo">
+              <img src="assets/career-product-2.jpg" alt="벚꽃을 배경으로 핑크 향수병을 촬영한 밝은 톤의 컨셉 사진" loading="lazy">
+            </div>
+            <div class="h-frame h-tl-photo">
+              <img src="assets/career-product-3.jpg" alt="홀로그램 포일 배경 위에 향수병 8개를 플랫레이로 촬영한 사진" loading="lazy">
+            </div>
+            <div class="h-frame h-tl-photo">
+              <img src="assets/career-product-4.jpg" alt="창을 통해 들어온 빛과 그림자가 드리운 테이블 위 향수병을 촬영한 사진" loading="lazy">
+            </div>
+          </div>
+          <p class="h-tl-caption">제품 촬영 작업물</p>
+        </div>
+        <div class="h-tl-text-col">
+          <div class="h-tl-year">2019 – 2025</div>
+          <h3>영상 제작 현장 7년</h3>
+          <p>드라마·엔터테인먼트 현장에서는 촬영과 조명을 직접 맡았고, 현장 스틸 사진과 메이킹 영상 작업도 함께 했습니다. 제품 촬영은 주로 뷰티 분야였고, 화장품은 물론 뷰티 기기(미용 기기) 촬영까지 다루며 회사가 내세우는 핵심 키워드와 타겟, 보여줘야 할 메시지를 매번 새로 파악하며 브랜드를 보는 눈을 길렀습니다. 최근에는 카메라로 직접 찍는 방식에 더해 힉스필드(Higgsfield) 같은 AI 영상 제작 툴로도 영상을 만들며 촬영의 범위를 넓혔습니다. 그 와중에 카메라 바디와 렌즈를 수없이 사고팔며 "상태 설명"과 실제 물건이 다른 경우를 여러 번 겪었고, 장비 거래의 불신과 비효율을 몸으로 느꼈습니다.</p>
+          <div class="h-chip-row">
+            <span class="h-chip h-stagger-item">촬영</span>
+            <span class="h-chip h-stagger-item">조명</span>
+            <span class="h-chip h-stagger-item">스틸·메이킹</span>
+            <span class="h-chip h-stagger-item">뷰티 제품 촬영</span>
+            <span class="h-chip h-stagger-item">AI 영상 제작(Higgsfield)</span>
+          </div>
+        </div>
       </div>
-      <div class="h-tl-item">
+      <div class="h-tl-item h-stagger-item">
         <div class="h-tl-year">2026</div>
-        <h3>AI·개발 학습 시작</h3>
-        <p>Anthropic, OpenAI, Google Cloud, IBM 등에서 AI·개발 기초를 다지며 코드로 문제를 푸는 법을 배웠습니다.</p>
+        <h3>창업 멘토링과 개발 학습</h3>
+        <p>이후 제품 제작, 창업 교육 분야 회사에서 창업 멘토로 활동하며, 회사마다 다른 비즈니스 모델·수익구조·마케팅 등 실제로 필요한 부분을 파악하는 역할을 했습니다. 동시에 영상 일을 병행하며 독학으로 Anthropic, OpenAI, Google Cloud, IBM 등의 과정을 듣고 자격증 6개를 모으며 AI로 할 수 있는 일의 범위를 넓혔고, 코드로 문제를 푸는 법도 익혔습니다.</p>
+        <div class="h-chip-row">
+          <span class="h-chip h-stagger-item">창업 멘토링</span>
+          <span class="h-chip h-stagger-item">BM·수익구조 진단</span>
+          <span class="h-chip h-stagger-item">Anthropic·OpenAI·Google Cloud·IBM 과정</span>
+          <span class="h-chip h-stagger-item">코드로 문제 해결</span>
+        </div>
       </div>
-      <div class="h-tl-item">
+      <div class="h-tl-item h-stagger-item">
         <div class="h-tl-year">2026</div>
         <h3>FRAME 출시</h3>
-        <p>카메라·필름 전문 중고거래 플랫폼을 기획부터 Supabase 연동까지 직접 만들어 배포했습니다.</p>
+        <p>카메라·필름 전문 중고거래 플랫폼을 기획부터 설계까지 직접 맡아, PASS 본인인증과 셔터수 메타데이터 검증, 6개월 시세 분석 기능까지 갖춰 Supabase 기반으로 배포했습니다.</p>
+        <div class="h-chip-row">
+          <span class="h-chip h-stagger-item">PASS 본인인증</span>
+          <span class="h-chip h-stagger-item">셔터수 메타데이터 검증</span>
+          <span class="h-chip h-stagger-item">6개월 시세 분석</span>
+          <span class="h-chip h-stagger-item">Supabase</span>
+        </div>
       </div>
-      <div class="h-tl-item">
+      <div class="h-tl-item h-stagger-item">
         <div class="h-tl-year">2026</div>
         <h3>My-Calendar v2.0</h3>
-        <p>세종사이버대학교 AI 공모전 출품작으로, macOS·Windows 듀얼 OS 데스크톱 앱을 완성했습니다.</p>
+        <p>세종사이버대학교 AI 공모전 출품작으로, 자연어로 일정을 입력하면 폴더 속 문서까지 요약해 보여주는 macOS·Windows 듀얼 OS 데스크톱 앱을 Swift·Electron·Gemini로 완성했습니다.</p>
+        <div class="h-chip-row">
+          <span class="h-chip h-stagger-item">자연어 일정 입력</span>
+          <span class="h-chip h-stagger-item">macOS·Windows 듀얼 OS</span>
+          <span class="h-chip h-stagger-item">Swift·Electron·Gemini</span>
+        </div>
       </div>
     </div>
   </div>
@@ -92,18 +149,18 @@
       <div class="h-project-media">
         <div class="h-frame">
           <div class="h-frame-bar"><span></span><span></span><span></span></div>
-          <img src="assets/frame-detail.jpg" alt="FRAME 매물 상세 화면 — 셔터수 검증 리포트와 실거래 시세 분석">
+          <img src="assets/frame-detail.jpg" width="800" height="499" alt="FRAME 매물 상세 화면 — 셔터수 검증 리포트와 실거래 시세 분석">
         </div>
       </div>
       <div class="h-project-copy">
         <p class="h-eyebrow">FRAME</p>
         <h2>카메라 하나만 전문으로 다루는 중고거래</h2>
-        <p class="h-tagline">"상태 S급"이라는 말만 믿고 나갔다가 스크래치 난 렌즈를 받아본 경험에서 시작했습니다. 수백만 원대 장비를 눈탱이 맞을 걱정 없이 거래할 수 있는, 카메라·필름 전용 버티컬 마켓플레이스입니다.</p>
+        <p class="h-tagline">"상태 S급"이라는 말만 믿고 나갔다가 스크래치 난 렌즈를 받아본 경험에서 시작했습니다. 그래서 믿을 건 말이 아니라 데이터라고 생각했고, 셔터수 메타데이터 검증과 PASS 본인인증, 6개월 실거래 시세 분석까지 묶어 수백만 원대 장비를 눈탱이 맞을 걱정 없이 거래할 수 있는 카메라·필름 전용 버티컬 마켓플레이스를 만들었습니다.</p>
         <div class="h-chip-row">
-          <span class="h-chip">PASS 2단계 본인인증</span>
-          <span class="h-chip">셔터수 메타데이터 검증</span>
-          <span class="h-chip">6개월 실거래 시세 분석</span>
-          <span class="h-chip">Supabase · JavaScript</span>
+          <span class="h-chip h-stagger-item">PASS 2단계 본인인증</span>
+          <span class="h-chip h-stagger-item">셔터수 메타데이터 검증</span>
+          <span class="h-chip h-stagger-item">6개월 실거래 시세 분석</span>
+          <span class="h-chip h-stagger-item">Supabase · JavaScript</span>
         </div>
         <div class="h-project-actions">
           <a href="frame.html" class="h-link-accent">자세히 보기</a>
@@ -119,19 +176,19 @@
   <div class="h-wrap">
     <div class="h-project-grid">
       <div class="h-project-media">
-        <div class="h-frame h-frame-plain">
-          <img src="assets/mycalendar-demo.gif" alt="My-Calendar 실사용 데모 — 자연어 일정 입력부터 폴더 원클릭 오픈까지">
+        <div class="h-frame">
+          <img src="assets/mycalendar-demo.gif" width="1280" height="720" alt="My-Calendar 실사용 데모 — 자연어 일정 입력부터 폴더 원클릭 오픈까지">
         </div>
       </div>
       <div class="h-project-copy">
         <p class="h-eyebrow">My-Calendar</p>
         <h2>일정과 로컬 폴더를 잇는 AI 스케줄러</h2>
-        <p class="h-tagline">회의 직전마다 탐색기를 뒤적이던 시간을 없앴습니다. 한 줄만 입력하면 일정과 작업 폴더가 바로 연결되고, 폴더 속 문서는 3줄로 요약돼 회의 전에 바로 보입니다.</p>
+        <p class="h-tagline">회의 직전마다 탐색기를 뒤적이던 시간을 없앴습니다. 한 줄만 입력하면 일정과 작업 폴더가 바로 연결되고, 그 폴더 속 문서는 3줄 요약으로 정리돼 회의 시작 전에 바로 확인할 수 있습니다.</p>
         <div class="h-chip-row">
-          <span class="h-chip">자연어 일정 입력</span>
-          <span class="h-chip">폴더 안건 3초 브리핑</span>
-          <span class="h-chip">macOS · Windows 완제품</span>
-          <span class="h-chip">Swift · Electron · Gemini</span>
+          <span class="h-chip h-stagger-item">자연어 일정 입력</span>
+          <span class="h-chip h-stagger-item">폴더 안건 3초 브리핑</span>
+          <span class="h-chip h-stagger-item">macOS · Windows 완제품</span>
+          <span class="h-chip h-stagger-item">Swift · Electron · Gemini</span>
         </div>
         <div class="h-project-actions">
           <a href="mycalendar.html" class="h-link-accent">자세히 보기</a>
@@ -145,51 +202,51 @@
 <section id="learning" class="h-learning h-reveal">
   <div class="h-wrap">
     <h2>계속 배우고 있습니다</h2>
-    <p>개발을 독학으로 시작한 지 1년이 채 안 됐다는 걸 숨기지 않습니다. 기초를 쌓으려 들은 과정들입니다.</p>
+    <p>개발을 독학으로 시작한 지 1년이 채 안 됐다는 걸 숨기지 않습니다. 기초를 쌓으려 들은 과정들이고, 특정 툴 하나를 깊게 판 것보다는 AI로 할 수 있는 일의 범위를 넓히는 데 집중했습니다.</p>
     <div class="h-cert-strip">
 
-      <a href="assets/certifications/claude-ai-fluency.pdf" target="_blank" class="h-cert-item">
-        <img src="assets/certifications/claude-ai-fluency.webp" alt="">
+      <a href="assets/certifications/claude-ai-fluency.pdf" target="_blank" class="h-cert-item h-stagger-item">
+        <img src="assets/certifications/claude-ai-fluency.webp" width="736" height="507" alt="">
         <div>
           <div class="h-cert-name">AI Fluency: Framework and Foundations</div>
           <div class="h-cert-org">Anthropic · Claude Academy</div>
         </div>
       </a>
 
-      <a href="assets/certifications/openai-ai-foundations.png" target="_blank" class="h-cert-item">
-        <img src="assets/certifications/openai-ai-foundations.png" alt="">
+      <a href="assets/certifications/openai-ai-foundations.png" target="_blank" class="h-cert-item h-stagger-item">
+        <img src="assets/certifications/openai-ai-foundations.png" width="400" height="400" alt="">
         <div>
           <div class="h-cert-name">AI Foundations</div>
           <div class="h-cert-org">OpenAI Academy</div>
         </div>
       </a>
 
-      <a href="assets/certifications/google-intro-genai.png" target="_blank" class="h-cert-item">
-        <img src="assets/certifications/google-intro-genai.png" alt="">
+      <a href="assets/certifications/google-intro-genai.png" target="_blank" class="h-cert-item h-stagger-item">
+        <img src="assets/certifications/google-intro-genai.png" width="245" height="225" alt="">
         <div>
           <div class="h-cert-name">Introduction to Generative AI</div>
           <div class="h-cert-org">Google Cloud</div>
         </div>
       </a>
 
-      <a href="assets/certifications/google-intro-llm.png" target="_blank" class="h-cert-item">
-        <img src="assets/certifications/google-intro-llm.png" alt="">
+      <a href="assets/certifications/google-intro-llm.png" target="_blank" class="h-cert-item h-stagger-item">
+        <img src="assets/certifications/google-intro-llm.png" width="245" height="225" alt="">
         <div>
           <div class="h-cert-name">Introduction to Large Language Models</div>
           <div class="h-cert-org">Google Cloud</div>
         </div>
       </a>
 
-      <a href="assets/certifications/google-ai-principles.png" target="_blank" class="h-cert-item">
-        <img src="assets/certifications/google-ai-principles.png" alt="">
+      <a href="assets/certifications/google-ai-principles.png" target="_blank" class="h-cert-item h-stagger-item">
+        <img src="assets/certifications/google-ai-principles.png" width="250" height="225" alt="">
         <div>
           <div class="h-cert-name">Applying AI Principles with Google Cloud</div>
           <div class="h-cert-org">Google Cloud</div>
         </div>
       </a>
 
-      <a href="assets/certifications/ibm-ai-fundamentals.png" target="_blank" class="h-cert-item">
-        <img src="assets/certifications/ibm-ai-fundamentals.png" alt="">
+      <a href="assets/certifications/ibm-ai-fundamentals.png" target="_blank" class="h-cert-item h-stagger-item">
+        <img src="assets/certifications/ibm-ai-fundamentals.png" width="600" height="600" alt="">
         <div>
           <div class="h-cert-name">Artificial Intelligence Fundamentals</div>
           <div class="h-cert-org">IBM SkillsBuild</div>
@@ -220,8 +277,22 @@
 </footer>
 
 <script>
+(function () {
+  var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var canHover = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+
+  /* ---- section reveal: native CSS scroll-timeline when the browser
+     supports it (and motion is allowed), IntersectionObserver fallback
+     otherwise. Never both at once, and never more than this one
+     fade+rise per section. ---- */
   var sections = document.querySelectorAll('.h-reveal');
-  if ('IntersectionObserver' in window) {
+  /* same reveal targets as above, plus the per-item stagger children
+     (timeline entries, chips, cert rows) — one mechanism handles both,
+     just a bigger observed/timed set */
+  var staggerItems = document.querySelectorAll('.h-stagger-item');
+  if (!reduced && window.CSS && CSS.supports && CSS.supports('animation-timeline: view()')) {
+    document.documentElement.classList.add('has-scroll-timeline');
+  } else if ('IntersectionObserver' in window) {
     var io = new IntersectionObserver(function (entries) {
       entries.forEach(function (entry) {
         if (entry.isIntersecting) {
@@ -231,9 +302,109 @@
       });
     }, { threshold: 0.15 });
     sections.forEach(function (s) { io.observe(s); });
+    staggerItems.forEach(function (s) { io.observe(s); });
   } else {
     sections.forEach(function (s) { s.classList.add('is-visible'); });
+    staggerItems.forEach(function (s) { s.classList.add('is-visible'); });
   }
+
+  /* ---- nav: hide on scroll-down, reveal on scroll-up, and a small
+     underline indicator that tracks the section in view. No bounce,
+     no stagger — just a fast, accurate response. ---- */
+  var nav = document.querySelector('.h-nav');
+  if (nav) {
+    var lastY = window.scrollY;
+    var ticking = false;
+    window.addEventListener('scroll', function () {
+      if (ticking) return;
+      ticking = true;
+      requestAnimationFrame(function () {
+        var y = window.scrollY;
+        nav.classList.toggle('is-scrolled', y > 8);
+        if (y > lastY && y > 120) {
+          nav.classList.add('is-hidden');
+        } else {
+          nav.classList.remove('is-hidden');
+        }
+        lastY = y;
+        ticking = false;
+      });
+    }, { passive: true });
+
+    var navTargets = [];
+    document.querySelectorAll('.h-nav-links a').forEach(function (a) {
+      var id = a.getAttribute('href');
+      var target = id && id.charAt(0) === '#' ? document.querySelector(id) : null;
+      if (target) navTargets.push({ link: a, el: target });
+    });
+    if (navTargets.length && 'IntersectionObserver' in window) {
+      var navIo = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (!entry.isIntersecting) return;
+          var match = navTargets.filter(function (t) { return t.el === entry.target; })[0];
+          if (!match) return;
+          navTargets.forEach(function (t) { t.link.classList.remove('is-active'); });
+          match.link.classList.add('is-active');
+        });
+      }, { rootMargin: '-45% 0px -45% 0px', threshold: 0 });
+      navTargets.forEach(function (t) { navIo.observe(t.el); });
+    }
+  }
+
+  // tilt / magnetic / cursor-glow only make sense with a real mouse,
+  // and only when the user hasn't asked for reduced motion
+  if (reduced || !canHover) return;
+
+  /* ---- whole page: very low-opacity cursor glow, orange tone only ---- */
+  var pageGlow = document.querySelector('.h-page-glow');
+  if (pageGlow) {
+    document.addEventListener('mousemove', function (e) {
+      pageGlow.style.setProperty('--mx', (e.clientX / window.innerWidth * 100) + '%');
+      pageGlow.style.setProperty('--my', (e.clientY / window.innerHeight * 100) + '%');
+      pageGlow.classList.add('is-active');
+    });
+    document.addEventListener('mouseleave', function () { pageGlow.classList.remove('is-active'); });
+  }
+
+  /* ---- project media: pointer tilt, capped at ~5.5deg ---- */
+  var TILT_MAX = 5.5;
+  function clampDeg(v) { return Math.max(-TILT_MAX, Math.min(TILT_MAX, v)); }
+  document.querySelectorAll('.h-frame').forEach(function (frame) {
+    frame.addEventListener('mousemove', function (e) {
+      var r = frame.getBoundingClientRect();
+      var px = (e.clientX - r.left) / r.width - 0.5;
+      var py = (e.clientY - r.top) / r.height - 0.5;
+      frame.classList.add('is-tilting');
+      frame.style.transform = 'rotateX(' + clampDeg(-py * TILT_MAX * 2).toFixed(2) + 'deg) rotateY(' + clampDeg(px * TILT_MAX * 2).toFixed(2) + 'deg)';
+    });
+    frame.addEventListener('mouseleave', function () {
+      frame.classList.remove('is-tilting');
+      frame.style.transform = '';
+    });
+  });
+
+  /* ---- buttons: barely-there magnetic pull (~0.25 of cursor offset)
+     plus a small press scale — "있는 듯 없는 듯", not a chase. ---- */
+  var PULL = 0.25;
+  document.querySelectorAll('.h-btn').forEach(function (btn) {
+    var pressed = false, curX = 0, curY = 0;
+    function apply() {
+      btn.style.transform = 'translate(' + curX.toFixed(1) + 'px, ' + curY.toFixed(1) + 'px) scale(' + (pressed ? 0.97 : 1) + ')';
+    }
+    btn.addEventListener('mousemove', function (e) {
+      var r = btn.getBoundingClientRect();
+      curX = (e.clientX - r.left - r.width / 2) * PULL;
+      curY = (e.clientY - r.top - r.height / 2) * PULL;
+      apply();
+    });
+    btn.addEventListener('mousedown', function () { pressed = true; apply(); });
+    btn.addEventListener('mouseup', function () { pressed = false; apply(); });
+    btn.addEventListener('mouseleave', function () {
+      pressed = false;
+      btn.style.transform = '';
+    });
+  });
+})();
 </script>
 
 </body>
