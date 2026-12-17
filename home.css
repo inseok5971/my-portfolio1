@@ -159,6 +159,7 @@ body.home a { color: inherit; text-decoration: none; }
   letter-spacing: -0.02em;
   margin: 0 0 28px;
   max-width: 16ch;
+  word-break: keep-all;
   background: linear-gradient(100deg, #ffffff 0%, #ffffff 48%, #ffd9b8 72%, var(--h-accent) 100%);
   -webkit-background-clip: text;
   background-clip: text;
@@ -558,6 +559,8 @@ body.home a { color: inherit; text-decoration: none; }
   letter-spacing: -0.01em;
   margin: 0 0 16px;
   line-height: 1.2;
+  word-break: keep-all;
+  text-wrap: balance;
 }
 
 .h-project-copy .h-tagline {
