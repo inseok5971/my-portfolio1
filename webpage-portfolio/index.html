@@ -14,16 +14,13 @@
       href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&family=Noto+Sans+KR:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
       rel="stylesheet"
     />
-    <script type="module" crossorigin src="./assets/index-BS3FwsE9.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-DV6Asu25.css">
+    <script type="module" crossorigin src="./assets/index-LLFIwWIt.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index--anScNTK.css">
   </head>
   <body>
     <div id="stage-viewport" class="stage-viewport">
-      <!-- Real Studio Photorealistic WebGL Canvas (Steps 01-06 Real Studio Mode) -->
+      <!-- Real Studio Photorealistic WebGL Canvas (Steps 01-06 Real Studio Stage & 8-Angle 360° Turntable) -->
       <canvas id="leica-canvas" class="leica-canvas" aria-label="Leica Q2 Real Studio Stage"></canvas>
-
-      <!-- Real-Time 360-Degree Free-Orbit 3D Canvas (Option C Finale 3D Mode) -->
-      <canvas id="orbit3d-canvas" class="orbit3d-canvas" aria-label="Leica Q2 360-Degree 3D Viewer"></canvas>
 
       <!-- Engineering Callout Pins (Only shown once step settles crisply) -->
       <div id="callout-layer" class="callout-layer" aria-hidden="true"></div>
@@ -124,18 +121,8 @@
         <p id="story-body" class="story-body"></p>
         <div id="story-metrics" class="story-metrics"></div>
 
-        <!-- STEP 06 Option C Finale Controls: 8-Angle Real 360° Turntable <-> 3D 360° Free Orbit -->
+        <!-- STEP 06 Finale Controls: 8-Angle Real Studio 360° Turntable -->
         <div id="finale-inspector" class="finale-inspector">
-          <div class="mode-switch-row" role="tablist" aria-label="완성 뷰 모드 전환">
-            <button type="button" id="btn-mode-real" class="mode-tab active" role="tab" aria-selected="true">
-              실물 360° 회전
-            </button>
-            <button type="button" id="btn-mode-3d" class="mode-tab" role="tab" aria-selected="false">
-              3D 360° 자유 회전
-            </button>
-          </div>
-
-          <!-- Real Studio 8-Angle Crisp 360° Turntable Controls -->
           <div id="real-turntable-controls" class="sub-controls">
             <div class="spin-scrubber-row">
               <span id="spin-deg-badge" class="spin-deg-badge">045°</span>
@@ -165,18 +152,6 @@
               <span class="sub-hint">화면 좌우 드래그 · 8각도 실물 스튜디오 360° 턴테이블</span>
               <button type="button" id="btn-goto-gallery" class="ghost-btn compact">촬영 결과물 ↓</button>
             </div>
-          </div>
-
-          <!-- 3D 360° Free Orbit Controls -->
-          <div id="orbit3d-controls" class="sub-controls" hidden>
-            <div class="orbit-action-row">
-              <button type="button" id="btn-3d-autorotate" class="ghost-btn compact active-toggle">
-                자동 360° 회전: ON
-              </button>
-              <button type="button" id="btn-3d-reset" class="ghost-btn compact">시점 초기화</button>
-              <button type="button" id="btn-goto-gallery-3d" class="ghost-btn compact">촬영 결과물 ↓</button>
-            </div>
-            <span class="sub-hint">마우스로 상하좌우 드래그해 360° 앞·뒤·상판을 자유롭게 둘러보세요.</span>
           </div>
         </div>
       </aside>
@@ -353,9 +328,9 @@
             <img src="./assets/leica/07c-complete-hero.jpg" alt="Leica Q2" class="purchase-thumb" />
             <div class="purchase-info">
               <span class="purchase-code">정인석 · INTERACTIVE WEB PORTFOLIO</span>
-              <h3 class="purchase-model-name">스크롤 스토리텔링 &amp; 3D 인터랙션 프로덕트 데모</h3>
+              <h3 class="purchase-model-name">스크롤 스토리텔링 &amp; WebGL 인터랙션 프로덕트 데모</h3>
               <p class="purchase-desc">
-                라이카 공식 사이트가 아닌 개인 포트폴리오 작업물입니다. 휠 스냅 기반의 연속 화면 전환, WebGL 셰이더, Three.js 360° 자유 회전과 실제 촬영 갤러리 UI를 직접 설계·구현했습니다.
+                라이카 공식 사이트가 아닌 개인 포트폴리오 작업물입니다. 휠 스냅 기반의 연속 화면 전환, WebGL 셰이더, 8각도 실물 360° 턴테이블과 실제 촬영 갤러리 UI를 직접 설계·구현했습니다.
               </p>
             </div>
           </div>
@@ -402,7 +377,7 @@
             <ul class="included-list">
               <li>휠 스냅 기반 8단계 연속 스토리텔링과 WebGL GLSL 화면 전환</li>
               <li>28–75mm 디지털 줌 시뮬레이터 및 센서 크롭·해상도 실시간 시각화</li>
-              <li>8각도 실물 360° 턴테이블 ↔ Three.js 3D 자유 회전 및 실제 Q2 촬영 갤러리</li>
+              <li>8각도 실물 스튜디오 360° 턴테이블 및 실제 Leica Q2 촬영 결과물 갤러리</li>
               <li>지금 보고 계신 "구매하기 → 포트폴리오·이력서" 반전 연출</li>
             </ul>
           </div>
