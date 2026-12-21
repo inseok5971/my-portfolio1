@@ -14,8 +14,8 @@
       href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&family=Noto+Sans+KR:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
       rel="stylesheet"
     />
-    <script type="module" crossorigin src="./assets/index-DGJ7G6JF.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-Dl51vx3V.css">
+    <script type="module" crossorigin src="./assets/index-BS3FwsE9.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-DV6Asu25.css">
   </head>
   <body>
     <div id="stage-viewport" class="stage-viewport">
@@ -437,7 +437,7 @@
             </button>
           </div>
 
-          <!-- Inline expandable contact drawer (action-only buttons; raw email & phone never exposed in DOM) -->
+          <!-- Inline expandable contact drawer (action-only links; raw email & phone never displayed in UI) -->
           <div id="contact-drawer" class="contact-drawer" hidden>
             <div class="contact-drawer-grid">
               <a
@@ -453,21 +453,33 @@
                 </span>
               </a>
 
-              <button type="button" id="btn-contact-email" class="contact-action-btn">
+              <a id="btn-contact-email" href="#" class="contact-action-btn">
                 <span class="contact-action-kicker">EMAIL</span>
                 <span class="contact-action-row">
                   <strong>메일로 연락하기</strong>
                   <span class="contact-chip-ext" aria-hidden="true">↗</span>
                 </span>
-              </button>
+              </a>
 
-              <button type="button" id="btn-contact-phone" class="contact-action-btn">
+              <a id="btn-contact-phone" href="#" class="contact-action-btn">
                 <span class="contact-action-kicker">PHONE</span>
                 <span class="contact-action-row">
                   <strong>전화번호로 연락하기</strong>
                   <span class="contact-chip-ext" aria-hidden="true">↗</span>
                 </span>
-              </button>
+              </a>
+            </div>
+
+            <div id="contact-feedback" class="contact-feedback" hidden>
+              <span id="contact-feedback-msg" class="contact-feedback-msg"></span>
+              <div id="contact-webmail-links" class="contact-webmail-links" hidden>
+                <a id="link-gmail-compose" href="#" target="_blank" rel="noopener noreferrer" class="webmail-pill">
+                  Gmail 웹으로 쓰기 ↗
+                </a>
+                <a id="link-naver-compose" href="#" target="_blank" rel="noopener noreferrer" class="webmail-pill">
+                  네이버 메일로 쓰기 ↗
+                </a>
+              </div>
             </div>
           </div>
         </div>
