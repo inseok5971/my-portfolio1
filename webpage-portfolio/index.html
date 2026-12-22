@@ -14,8 +14,8 @@
       href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&family=Noto+Sans+KR:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
       rel="stylesheet"
     />
-    <script type="module" crossorigin src="./assets/index-Cp6-s_zg.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-7MuYL4z8.css">
+    <script type="module" crossorigin src="./assets/index-DKCo4gXk.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-GpazhkQZ.css">
   </head>
   <body>
     <div id="stage-viewport" class="stage-viewport">
@@ -121,35 +121,33 @@
         <p id="story-body" class="story-body"></p>
         <div id="story-metrics" class="story-metrics"></div>
 
-        <!-- STEP 06 Finale Controls: 8-Angle Real Studio 360° Turntable -->
+        <!-- STEP 06 Finale Controls: Scroll-Driven 8-Angle 360° Studio Orbit Meter -->
         <div id="finale-inspector" class="finale-inspector">
-          <div id="real-turntable-controls" class="sub-controls">
-            <div class="spin-scrubber-row">
-              <span id="spin-deg-badge" class="spin-deg-badge">045°</span>
-              <input
-                type="range"
-                id="spin-deg-slider"
-                class="spin-deg-slider"
-                min="0"
-                max="315"
-                step="45"
-                value="45"
-                aria-label="실물 8각도 각도 조절"
-              />
-              <button type="button" id="btn-real-autorotate" class="ghost-btn compact">자동 회전: OFF</button>
+          <div class="orbit-meter">
+            <div class="orbit-meter-head">
+              <div class="orbit-readout">
+                <span id="spin-deg-badge" class="spin-deg-badge">045°</span>
+                <span id="spin-angle-label" class="spin-angle-label">히어로 45°</span>
+              </div>
+              <span id="spin-progress-pct" class="orbit-progress-pct">0° / 360°</span>
             </div>
-            <div class="angle-btn-row" role="group" aria-label="실물 8각도 선택">
-              <button type="button" class="angle-btn" data-deg="0">0°</button>
-              <button type="button" class="angle-btn active" data-deg="45">45°</button>
-              <button type="button" class="angle-btn" data-deg="90">90°</button>
-              <button type="button" class="angle-btn" data-deg="135">135°</button>
-              <button type="button" class="angle-btn" data-deg="180">180°</button>
-              <button type="button" class="angle-btn" data-deg="225">225°</button>
-              <button type="button" class="angle-btn" data-deg="270">270°</button>
-              <button type="button" class="angle-btn" data-deg="315">315°</button>
+            <div
+              id="spin-orbit-track"
+              class="orbit-track"
+              role="progressbar"
+              aria-label="360도 스크롤 회전 진행률"
+              aria-valuemin="0"
+              aria-valuemax="360"
+              aria-valuenow="0"
+            >
+              <div id="spin-progress-fill" class="orbit-track-fill"></div>
+              <div class="orbit-ticks" aria-hidden="true">
+                <span></span><span></span><span></span><span></span><span></span>
+                <span></span><span></span><span></span><span></span>
+              </div>
             </div>
             <div class="sub-hint-row">
-              <span class="sub-hint">화면 좌우 드래그 · 8각도 실물 스튜디오 턴테이블</span>
+              <span id="spin-scroll-hint" class="sub-hint">스크롤을 내려 360° 회전 · 완주 시 다음 단계</span>
               <button type="button" id="btn-goto-gallery" class="ghost-btn compact">촬영 결과물 ↓</button>
             </div>
           </div>
@@ -382,7 +380,7 @@
             <ul class="included-list">
               <li>휠 스냅 기반 8단계 연속 스토리텔링과 WebGL GLSL 화면 전환</li>
               <li>28–75mm 디지털 줌 시뮬레이터 및 센서 크롭·해상도 실시간 시각화</li>
-              <li>8각도 실물 스튜디오 턴테이블 및 실제 Leica Q2 촬영 결과물 갤러리</li>
+              <li>스크롤 연동 8각도 실물 스튜디오 턴테이블 및 실제 Leica Q2 촬영 결과물 갤러리</li>
               <li>지금 보고 계신 "구매하기 → 포트폴리오·이력서" 반전 연출</li>
             </ul>
           </div>
