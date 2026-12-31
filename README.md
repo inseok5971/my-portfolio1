@@ -22,7 +22,8 @@
 - **GitHub & 다운로드**: https://github.com/inseok5971/My-Calendar
 
 ### 3. Leica Q2 인터랙티브 웹 쇼케이스
-- 휠 스냅 기반 8단계 부품 분해·완성 스토리텔링, WebGL GLSL 셰이더 전환, **스크롤 연동 8각도 360° 실물 스튜디오 턴테이블**, 28–75mm 화각 줌·센서 크롭 시뮬레이터, 실제 Leica Q2 촬영 결과물 갤러리 구현 *(라이카 공식 사이트가 아닌 개인 포트폴리오 작업물)*
+- 직접 쓰고 있는 Leica Q2를 부품화해 휠 스냅 기반 8단계 조립 스토리텔링, WebGL GLSL 셰이더 전환, **스크롤 연동 8각도 360° 실물 스튜디오 턴테이블**, 28–75mm 화각 줌·센서 크롭 시뮬레이터, 실제 Leica Q2 촬영 결과물 갤러리 구현 *(라이카 공식 사이트가 아닌 개인 포트폴리오 작업물)*
+- **상세 설명**: https://inseok5971.github.io/my-portfolio1/leica.html
 - **라이브 데모**: https://inseok5971.github.io/Leica-Q2-Web-Page/
 - **GitHub**: https://github.com/inseok5971/Leica-Q2-Web-Page
 - **스택**: `TypeScript` · `Vite` · `Three.js (WebGL)` · `Web Audio API`
